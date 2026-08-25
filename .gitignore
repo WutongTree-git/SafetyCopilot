@@ -1,0 +1,43 @@
+# python
+*.pyc
+**/__pycache__/
+.pytest_cache/
+.pydevproject
+*.egg-info/
+build/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# model and generated data
+*.ckpt
+*.pth
+*.pt
+*.npy
+*.npz
+*.onnx
+
+# runtime files
+*.log
+*.pkl
+*.pcd
+wandb/
+lightning_logs/
+outputs/
+work_dirs/
+.hydra/
+
+/nuplan/
+exp/
+download/
+dataset/
+ckpts/
+
+vis/
+extra_data/
+
+trans.sh

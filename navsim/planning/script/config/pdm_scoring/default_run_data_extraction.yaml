@@ -1,0 +1,23 @@
+hydra:
+  run:
+    dir: ${output_dir}
+  output_subdir: ${output_dir}/code/hydra
+  searchpath:
+    - pkg://navsim.planning.script.config.common
+
+defaults:
+  - default_common
+  - default_evaluation
+  - adversary: challenger
+  - override scene_filter: navtrain
+
+split: train
+experiment_name: challenger_data_extraction
+# Keep the extraction artifact location identical to prepare_challenger_data.sh.
+output_dir: ${oc.env:NAVSIM_EXP_ROOT,./exp}/${experiment_name}
+
+# CEM extraction uses the unconditional Challenger teacher, not a paper model.
+adversary_ckpt_path: ${oc.env:CHALLENGER_TEACHER_CKPT,./navsim/challenger/atg/ckpts/checkpoints/ig360_adv.ckpt}
+extraction_device: cuda
+extraction_output_dir: ${output_dir}/navsim_atg_train_data
+visualization_output_dir: ${output_dir}/vis_check

@@ -1,0 +1,1146 @@
+{
+    "directed": true,
+    "multigraph": false,
+    "graph": {},
+    "nodes": [
+        {
+            "layer": "host_behavior",
+            "id": "本车适中速度行驶"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象紧急制动"
+        },
+        {
+            "layer": "sglx",
+            "id": "追尾"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车跟车距离过近"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车超速行驶"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象强行变道"
+        },
+        {
+            "layer": "sglx",
+            "id": "多车连环相撞"
+        },
+        {
+            "layer": "jtlzt",
+            "id": "前方中度拥堵"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象连续变道"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车急减速"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车跟车距离适中"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象未打转向灯变道"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象超速行驶"
+        },
+        {
+            "layer": "Interaction_type",
+            "id": "与前车交互"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车急变道驶出"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象低速行驶"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象在禁止掉头的区域掉头"
+        },
+        {
+            "layer": "jtlzt",
+            "id": "交通流振荡"
+        },
+        {
+            "layer": "dlsj",
+            "id": "路面不平整/坑洼"
+        },
+        {
+            "layer": "bzbx",
+            "id": "标志标线不清晰/缺失"
+        },
+        {
+            "layer": "bzbx",
+            "id": "缺少必要的提示标志"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车急变道切入"
+        },
+        {
+            "layer": "jtlzt",
+            "id": "正常交通流"
+        },
+        {
+            "layer": "bad_state",
+            "id": "前方发生碰撞"
+        },
+        {
+            "layer": "jtlzt",
+            "id": "前方轻度拥堵"
+        },
+        {
+            "layer": "crash_area",
+            "id": "城市路段"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象在实线区域变道"
+        },
+        {
+            "layer": "sglx",
+            "id": "刮蹭"
+        },
+        {
+            "layer": "Interaction_type",
+            "id": "与邻车交互"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象跨多条车道变道"
+        },
+        {
+            "layer": "dlsj",
+            "id": "缺少紧急停车带"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象正常行驶"
+        },
+        {
+            "layer": "bad_state",
+            "id": "行人/非机动车突然横穿马路"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车偏离车道"
+        },
+        {
+            "layer": "sglx",
+            "id": "撞固定物"
+        },
+        {
+            "layer": "sglx",
+            "id": "侧面碰撞"
+        },
+        {
+            "layer": "bad_state",
+            "id": "前方货车掉落货物"
+        },
+        {
+            "layer": "crash_area",
+            "id": "城市交叉口"
+        },
+        {
+            "layer": "dlsj",
+            "id": "混合交通"
+        },
+        {
+            "layer": "dlsj",
+            "id": "道路宽度不足"
+        },
+        {
+            "layer": "sglx",
+            "id": "正面碰撞"
+        },
+        {
+            "layer": "dlsj",
+            "id": "道路几何设计正常"
+        },
+        {
+            "layer": "sdyc",
+            "id": "违章停车"
+        },
+        {
+            "layer": "sdyc",
+            "id": "交互对象变道犹豫不决"
+        },
+        {
+            "layer": "bad_state",
+            "id": "路段无异常状态"
+        },
+        {
+            "layer": "xhdwt",
+            "id": "信号灯正常"
+        },
+        {
+            "layer": "host_behavior",
+            "id": "本车低速行驶"
+        },
+        {
+            "layer": "bzbx",
+            "id": "限速设置不合理"
+        },
+        {
+            "layer": "crash_area",
+            "id": "快速路"
+        },
+        {
+            "layer": "sdyc",
+            "id": "前车溜车"
+        },
+        {
+            "layer": "xhdwt",
+            "id": "信号灯故障"
+        },
+        {
+            "layer": "crash_area",
+            "id": "高速公路"
+        },
+        {
+            "layer": "zmwt",
+            "id": "道路照明不足"
+        },
+        {
+            "layer": "bzbx",
+            "id": "交通标志标线正常"
+        },
+        {
+            "layer": "relative_pos",
+            "id": "交互对象位于左前方"
+        },
+        {
+            "layer": "relative_pos",
+            "id": "交互对象位于右前方"
+        },
+        {
+            "layer": "relative_pos",
+            "id": "交互对象位于正前方"
+        },
+        {   "layer": "relative_pos", 
+            "id": "交互对象位于左侧" 
+        },
+        {   "layer": "relative_pos", 
+            "id": "交互对象位于右侧" 
+        }
+    ],
+    "links": [
+        {
+            "reason": "L3 可能导致",
+            "source": "本车适中速度行驶",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3(一定程度影响)",
+            "source": "本车适中速度行驶",
+            "target": "交互对象紧急制动"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "本车适中速度行驶",
+            "target": "道路几何设计正常"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车适中速度行驶",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L4关联因果",
+            "source": "本车适中速度行驶",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "交互对象紧急制动",
+            "target": "追尾"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象紧急制动",
+            "target": "本车跟车距离适中"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "交互对象紧急制动",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象紧急制动",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "交互对象紧急制动",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "可能导致",
+            "source": "交互对象紧急制动",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象紧急制动",
+            "target": "本车急变道切入"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "交互对象紧急制动",
+            "target": "本车急变道驶出"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象紧急制动",
+            "target": "正面碰撞"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "本车跟车距离过近",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "本车跟车距离过近",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "本车跟车距离过近",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "本车跟车距离过近",
+            "target": "交互对象未打转向灯变道"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "本车跟车距离过近",
+            "target": "交互对象紧急制动"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "本车跟车距离过近",
+            "target": "交互对象低速行驶"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车跟车距离过近",
+            "target": "交互对象强行变道"
+        },
+        {
+            "reason": "L2(主要导致)",
+            "source": "本车跟车距离过近",
+            "target": "交互对象连续变道"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "本车跟车距离过近",
+            "target": "刮蹭"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "本车跟车距离过近",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "本车超速行驶",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L1(直接导致)",
+            "source": "本车超速行驶",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "本车超速行驶",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "交互对象强行变道",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象强行变道",
+            "target": "本车跟车距离适中"
+        },
+        {
+            "reason": "可能导致",
+            "source": "交互对象强行变道",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "可能导致",
+            "source": "交互对象强行变道",
+            "target": "追尾"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "交互对象强行变道",
+            "target": "与邻车交互"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象强行变道",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象强行变道",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L1(直接导致)",
+            "source": "交互对象强行变道",
+            "target": "本车急变道切入"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交互对象强行变道",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象强行变道",
+            "target": "正面碰撞"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象强行变道",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "交互对象强行变道",
+            "target": "刮蹭"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交互对象强行变道",
+            "target": "前方轻度拥堵"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "交互对象强行变道",
+            "target": "本车急变道驶出"
+        },
+        {
+            "reason": "L3一定程度影响",
+            "source": "交互对象强行变道",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "前方中度拥堵",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "与前车交互"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "本车适中速度行驶"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "前方中度拥堵",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3中等影响因果",
+            "source": "前方中度拥堵",
+            "target": "本车跟车距离适中"
+        },
+        {
+            "reason": "L4关联因果",
+            "source": "前方中度拥堵",
+            "target": "本车超速行驶"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "交互对象紧急制动"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "交互对象未打转向灯变道"
+        },
+        {
+            "reason": "L3(一定程度影响)",
+            "source": "前方中度拥堵",
+            "target": "交互对象强行变道"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "城市路段"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "前方中度拥堵",
+            "target": "本车急变道切入"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "交互对象连续变道"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "交互对象低速行驶"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "前方中度拥堵",
+            "target": "交互对象跨多条车道变道"
+        },
+        {
+            "reason": "L1(直接导致)",
+            "source": "前方中度拥堵",
+            "target": "快速路"
+        },
+        {
+            "reason": "L2(主要导致)",
+            "source": "交互对象连续变道",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象连续变道",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象连续变道",
+            "target": "道路宽度不足"
+        },
+        {
+            "reason": "L2(主要导致)",
+            "source": "交互对象连续变道",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象连续变道",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象连续变道",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车急减速",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "可能导致",
+            "source": "本车急减速",
+            "target": "追尾"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "本车急减速",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车急减速",
+            "target": "刮蹭"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "本车急减速",
+            "target": "交互对象紧急制动"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车急减速",
+            "target": "正面碰撞"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车急减速",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "本车急减速",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "本车跟车距离适中",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车跟车距离适中",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车跟车距离适中",
+            "target": "刮蹭"
+        },
+        {
+            "reason": "可能导致(L3)",
+            "source": "本车跟车距离适中",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "交互对象未打转向灯变道",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "显著影响",
+            "source": "交互对象未打转向灯变道",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象未打转向灯变道",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3一定程度影响本车急减速",
+            "source": "交互对象未打转向灯变道",
+            "target": "本车跟车距离适中"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交互对象未打转向灯变道",
+            "target": "追尾"
+        },
+        {
+            "reason": "直接导致",
+            "source": "交互对象未打转向灯变道",
+            "target": "本车急变道切入"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象未打转向灯变道",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "交互对象未打转向灯变道",
+            "target": "前方轻度拥堵"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "交互对象未打转向灯变道",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "交互对象未打转向灯变道",
+            "target": "本车急变道驶出"
+        },
+        {
+            "reason": "L3一定程度影响",
+            "source": "交互对象未打转向灯变道",
+            "target": "本车适中速度行驶"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象未打转向灯变道",
+            "target": "前方发生碰撞"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象未打转向灯变道",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象超速行驶",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交互对象超速行驶",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "与前车交互",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车急变道驶出",
+            "target": "交互对象未打转向灯变道"
+        },
+        {
+            "reason": "L2强影响因果",
+            "source": "本车急变道驶出",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "显著影响",
+            "source": "交互对象低速行驶",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "交互对象低速行驶",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交互对象低速行驶",
+            "target": "前方轻度拥堵"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象低速行驶",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象低速行驶",
+            "target": "本车跟车距离适中"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象低速行驶",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象低速行驶",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象低速行驶",
+            "target": "本车低速行驶"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象低速行驶",
+            "target": "本车适中速度行驶"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交互对象在禁止掉头的区域掉头",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象在禁止掉头的区域掉头",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象在禁止掉头的区域掉头",
+            "target": "追尾"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交通流振荡",
+            "target": "本车急变道切入"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交通流振荡",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交通流振荡",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L2(显著影响)",
+            "source": "交通流振荡",
+            "target": "交互对象紧急制动"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "交通流振荡",
+            "target": "交互对象强行变道"
+        },
+        {
+            "reason": "可能导致",
+            "source": "交通流振荡",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交通流振荡",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "路面不平整/坑洼",
+            "target": "追尾"
+        },
+        {
+            "reason": "一定程度影响(L3)",
+            "source": "标志标线不清晰/缺失",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "一定程度影响",
+            "source": "标志标线不清晰/缺失",
+            "target": "交互对象强行变道"
+        },
+        {
+            "reason": "L3(一定程度影响)",
+            "source": "标志标线不清晰/缺失",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "标志标线不清晰/缺失",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "标志标线不清晰/缺失",
+            "target": "混合交通"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "缺少必要的提示标志",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "本车急变道切入",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "本车急变道切入",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "本车急变道切入",
+            "target": "追尾"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "本车急变道切入",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "正常交通流",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "正常交通流",
+            "target": "交互对象低速行驶"
+        },
+        {
+            "reason": "L4关联因果",
+            "source": "正常交通流",
+            "target": "本车急变道切入"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "正常交通流",
+            "target": "追尾"
+        },
+        {
+            "reason": "直接导致",
+            "source": "前方发生碰撞",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "前方发生碰撞",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L3一定程度影响",
+            "source": "前方轻度拥堵",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "前方轻度拥堵",
+            "target": "追尾"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "城市路段",
+            "target": "前方中度拥堵"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "城市路段",
+            "target": "本车跟车距离过近"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "城市路段",
+            "target": "追尾"
+        },
+        {
+            "reason": "L1直接导致",
+            "source": "城市路段",
+            "target": "混合交通"
+        },
+        {
+            "reason": "L2(主要导致)",
+            "source": "交互对象在实线区域变道",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "交互对象在实线区域变道",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L1(直接导致)",
+            "source": "与邻车交互",
+            "target": "交互对象紧急制动"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "与邻车交互",
+            "target": "交互对象未打转向灯变道"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "与邻车交互",
+            "target": "交互对象强行变道"
+        },
+        {
+            "reason": "L3中等影响因果",
+            "source": "与邻车交互",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "与邻车交互",
+            "target": "交互对象正常行驶"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象跨多条车道变道",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L2(主要导致)",
+            "source": "交互对象跨多条车道变道",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "交互对象跨多条车道变道",
+            "target": "多车连环相撞"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "交互对象跨多条车道变道",
+            "target": "追尾"
+        },
+        {
+            "reason": "L3(中等影响因果)",
+            "source": "交互对象跨多条车道变道",
+            "target": "道路宽度不足"
+        },
+        {
+            "reason": "L4关联因果",
+            "source": "交互对象正常行驶",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L3可能导致",
+            "source": "交互对象正常行驶",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L1(直接导致)",
+            "source": "本车偏离车道",
+            "target": "刮蹭"
+        },
+        {
+            "reason": "L1(直接导致)",
+            "source": "本车偏离车道",
+            "target": "撞固定物"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "本车偏离车道",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L3一定程度影响",
+            "source": "城市交叉口",
+            "target": "侧面碰撞"
+        },
+        {
+            "reason": "L2强影响因果",
+            "source": "混合交通",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(可能导致)",
+            "source": "混合交通",
+            "target": "交互对象未打转向灯变道"
+        },
+        {
+            "reason": "L3一定程度影响",
+            "source": "道路宽度不足",
+            "target": "城市交叉口"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "道路宽度不足",
+            "target": "本车偏离车道"
+        },
+        {
+            "reason": "L1(直接因果)",
+            "source": "道路几何设计正常",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "交互对象变道犹豫不决",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L4(相关于)",
+            "source": "限速设置不合理",
+            "target": "正常交通流"
+        },
+        {
+            "reason": "L3一定程度影响",
+            "source": "限速设置不合理",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L3(存在一定影响)",
+            "source": "快速路",
+            "target": "本车跟车距离适中"
+        },
+        {
+            "reason": "L2主要导致",
+            "source": "前车溜车",
+            "target": "交通流振荡"
+        },
+        {
+            "reason": "L2(强影响因果)",
+            "source": "信号灯故障",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "高速公路",
+            "target": "追尾"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "道路照明不足",
+            "target": "混合交通"
+        },
+        {
+            "reason": "L2显著影响",
+            "source": "道路照明不足",
+            "target": "本车急减速"
+        },
+        {
+            "reason": "L4(关联因果)",
+            "source": "交通标志标线正常",
+            "target": "追尾"
+        },
+        { "reason": "L4(常见场景)", "source": "城市路段", "target": "交互对象位于左前方" },
+    { "reason": "L4(常见场景)", "source": "快速路", "target": "交互对象位于右前方" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于左前方", "target": "交互对象强行变道" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于右前方", "target": "交互对象强行变道" },
+    { "reason": "L1(直接因果)", "source": "交互对象强行变道", "target": "本车急减速" },
+    { "reason": "L1(直接因果)", "source": "交互对象强行变道", "target": "本车急变道驶出" },
+    { "reason": "L2(强影响因果)", "source": "本车急减速", "target": "侧面碰撞" },
+    { "reason": "L3(可能导致)", "source": "本车急变道驶出", "target": "刮蹭" },
+
+    { "reason": "L2(高风险行为)", "source": "交互对象位于左前方", "target": "交互对象未打转向灯变道" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于右前方", "target": "交互对象未打转向灯变道" },
+    { "reason": "L1(直接因果)", "source": "交互对象未打转向灯变道", "target": "本车急减速" },
+    { "reason": "L2(强影响因果)", "source": "本车急减速", "target": "刮蹭" },
+
+    { "reason": "L4(常见场景)", "source": "城市交叉口", "target": "交互对象位于正前方" },
+    { "reason": "L3(常见诱因)", "source": "前方轻度拥堵", "target": "本车跟车距离过近" },
+    { "reason": "L1(直接因果)", "source": "本车跟车距离过近", "target": "交互对象位于正前方" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于正前方", "target": "交互对象紧急制动" },
+    { "reason": "L1(直接因果)", "source": "交互对象紧急制动", "target": "追尾" },
+    { "reason": "L2(强影响因果)", "source": "追尾", "target": "正面碰撞" },
+
+    { "reason": "L4(常见场景)", "source": "快速路", "target": "交互对象位于正前方" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于正前方", "target": "交互对象低速行驶" },
+    { "reason": "L2(强影响因果)", "source": "交互对象低速行驶", "target": "本车急变道驶出" },
+    { "reason": "L2(强影响因果)", "source": "交互对象低速行驶", "target": "交通流振荡" },
+    { "reason": "L3(可能导致)", "source": "本车急变道驶出", "target": "与邻车交互" },
+
+    { "reason": "L4(常见场景)", "source": "混合交通", "target": "交互对象位于左侧" },
+    { "reason": "L4(常见场景)", "source": "混合交通", "target": "交互对象位于右侧" },
+    { "reason": "L3(中等影响)", "source": "交互对象位于左侧", "target": "本车偏离车道" },
+    { "reason": "L3(中等影响)", "source": "交互对象位于右侧", "target": "本车偏离车道" },
+    { "reason": "L1(直接因果)", "source": "本车偏离车道", "target": "刮蹭" },
+
+    { "reason": "L4(具体化)", "source": "交互对象位于左前方", "target": "与邻车交互" },
+    { "reason": "L4(具体化)", "source": "交互对象位于右前方", "target": "与邻车交互" },
+    { "reason": "L4(具体化)", "source": "交互对象位于左侧", "target": "与邻车交互" },
+    { "reason": "L4(具体化)", "source": "交互对象位于右侧", "target": "与邻车交互" },
+    { "reason": "L4(具体化)", "source": "交互对象位于正前方", "target": "与前车交互" },
+
+    { "reason": "L4(常见场景)", "source": "正常交通流", "target": "交互对象位于左侧" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于左侧", "target": "交互对象强行变道" },
+
+    { "reason": "L4(常见状态)", "source": "本车适中速度行驶", "target": "交互对象位于右侧" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于右侧", "target": "交互对象未打转向灯变道" },
+    { "reason": "L1(直接因果)", "source": "交互对象未打转向灯变道", "target": "刮蹭" },
+    { "reason": "L2(强影响因果)", "source": "交互对象未打转向灯变道", "target": "侧面碰撞" },
+
+    { "reason": "L3(常见诱因)", "source": "前方轻度拥堵", "target": "交互对象位于右侧" },
+    { "reason": "L2(高风险行为)", "source": "交互对象位于右侧", "target": "交互对象强行变道" },
+
+    { "reason": "L3(常见于)", "source": "交互对象位于左侧", "target": "交互对象连续变道" },
+    { "reason": "L3(常见于)", "source": "交互对象位于右侧", "target": "交互对象在实线区域变道" }
+
+    ]
+}

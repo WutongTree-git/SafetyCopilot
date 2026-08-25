@@ -1,0 +1,14 @@
+# SafetyCopilot adversary configuration for all supported base planners.
+
+# 这个配置块的名字将是 'adversary'
+
+enable: true
+
+# 默认的对抗行为描述 (可以在命令行覆盖)
+description: "左前方，切入"
+
+# 默认的 Challenger 模型检查点路径 (必须在命令行覆盖)
+ckpt_path: ??? # 留空或给一个无效路径，强制在命令行中指定
+
+# 知识图谱文件路径 (这是让动态生成生效的关键)
+kg_graph_path: ${oc.env:NAVSIM_DEVKIT_ROOT,.}/navsim/challenger/atg/advtg/Knowledge_Graph/assets/original_graph_first_up.json

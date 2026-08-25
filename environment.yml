@@ -1,0 +1,7 @@
+name: safetycopilot
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9  #3.9?
+  - pip=23.3.1
+  - nb_conda_kernels
