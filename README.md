@@ -12,7 +12,9 @@ This repository is intentionally limited while the original paper-era project is
 - the 97-scenario braking and cut-in risk subset; and
 - the WoTE evaluation and Challenger training entrypoints.
 
-Datasets, checkpoints, experiment outputs, internal recovery notes, tests, figures, and bundled copies of upstream frameworks are intentionally not included.
+Tracked source copies of NAVSIM and nuPlan are included so the restored integration can be inspected in context. Their upstream tests, documentation, and license files are retained as part of those copies.
+
+Datasets, checkpoints, experiment outputs, internal recovery notes, and SafetyCopilot recovery-test artifacts are intentionally not included.
 
 SafetyCopilot builds on [NAVSIM](https://github.com/autonomousvision/navsim) and uses [WoTE](https://arxiv.org/abs/2504.01941) as one of its base planning agents. The retained `WoTE` identifiers refer to that base agent; `SafetyCopilot` is the safety-layer project name.
 
